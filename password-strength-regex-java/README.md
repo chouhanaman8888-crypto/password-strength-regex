@@ -35,15 +35,10 @@ If all conditions are met, the password passes; otherwise, it fails.
 4️⃣ Output Screenshots
 The program tests the following passwords: ["abc", "123456", "Pass@123", "Admin"].
 
-Example console output:
+Below is the sample console output of the program:
+![PASSWORD-STRENGTH-REGEX](screenshots/preview.png)
+Give the reason why password fail instead of just fail
 
---- Password Strength Report ---
-Password: abc -> FAIL
-Password: 123456 -> FAIL
-Password: Pass@123 -> PASS
-Password: Admin -> FAIL
---------------------------------
-Embed a screenshot of your terminal output here for proof.
 
 5️⃣ Future Improvements
 If I had more time, I would:
@@ -53,5 +48,6 @@ Make password rules configurable, e.g., minimum length or allowed special charac
 Add a strength meter (weak, medium, strong)
 
 Include JUnit tests for automated validation
+
 
 Create a GUI version for easier use
